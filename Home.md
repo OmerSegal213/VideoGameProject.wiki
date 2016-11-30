@@ -52,3 +52,41 @@ Steve: Maps
 Emma: assets 
 Savannah: inventory and music 
 Omer: AI and Combat
+  
+-3 towns 
+-town: uber capital 
+-bright capital in prologue 
+-darker once stuff begins 
+-town: small, rundown village / small town: 
+- 
+-town: underwater town 
+- 
+-town: sky venice 
+- 
+ 
+ 
+-plot: 
+-tutorial + introduction of king (prologue) 
+-bright capital 
+-tutorial is king learning to fight 
+-after fake battle with bodyguard, rebels attack king (capital) 
+-first real fight 
+Go to the first town, help citizens fix stuff, be the good guy (town 2) 
+Party progression 2 > 3 > 4 
+Bandits attack the town, you defeat them, bandit leader joins you (town 2) 
+Go to the 3rd and epic water town 
+Help people build an army 
+Retake capital 
+Task list 
+Complete tutorial 
+Escape the castle 
+Talk to Savannah the house owner who tells you to go help her find her house 
+Do Chinaman's tasks (fight giant panda...) 
+Find Savannah's house by climbing a tree 
+Help Savannah rebuild her home > she lets you rest for a couple of days 
+Find Steve the Mathemagician > Tutorial on skill points  > Steve tells the king that the queen has been kidnapped by the rebels in the evil dungeon in the skytown – in order to get Steve to help you, you need to bring him noodles 
+Travel to Skytown  
+Rescue the queen from the evil dungeon ship in skytown 
+10 . Go to the skytown and meet olavi in a tower and he will tell you to go through elevators and you have to complete puzzles to get to the bottom of the elevators where you meet someone else 
+Possible Skills: 
+flying/hovering
